@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+model/
+.env
+*.env
+
+# journaux et scripts du compte rendu (hors depot)
+cr/
